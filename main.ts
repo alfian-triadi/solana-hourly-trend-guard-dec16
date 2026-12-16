@@ -17,7 +17,7 @@ const HARD_STOP = 0.93; // exit at -10% vs cost
 const TRAIL = 0.94; // exit after giving back 8% from peak value
 const COOLDOWN_BARS = 8;
 const SLOTS = 8;
-const MAX_SLIPPAGE_BPS = 150;
+const MAX_SLIPPAGE_BPS = 150; // tolerate 1.5% move+impact at the next open; wider caps filled badly in dev
 
 interface Series {
   fast: number | null;
